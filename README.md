@@ -1,2 +1,2 @@
-#Códigos de exercícios em diferentes linguagens de programação.
+Códigos de exercícios em diferentes linguagens de programação.
 ---
