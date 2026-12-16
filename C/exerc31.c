@@ -1,5 +1,7 @@
 // Peça um número inteiro e determine se ele é primo.
 // por 1 e ele mesmo
+//copiei da internet porque esse não consegui de jeito nennhum!
+
 #include <stdio.h>
 #include <locale.h>
 #include <stdlib.h>
